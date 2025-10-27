@@ -1,2 +1,2 @@
 # TDS
-Trajectory-based Difficulty Score experiments
+Trajectory-based Difficulty Score paper experiments
