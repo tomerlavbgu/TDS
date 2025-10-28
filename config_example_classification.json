@@ -1,9 +1,9 @@
 {
     "task": "classification",
-    "repeats": 5,
+    "repeats": 10,
     "datasets": ["adult", "bank", "banknote", "breast_cancer", "credit", "synthetic", "jannis", "stroke", "wids"],
     "n_estimators": [100, 300, 1000],
-    "max_depths": [6],
+    "max_depths": [6, 8],
     "n_samples": 20000,
     "n_features": 20,
     "n_informative": 15,
@@ -35,7 +35,6 @@
     ],
 
     "ranking_model_size": 100,
-    "delta_mode": "per_sample",
     "trim_to": 400,
     "compress_to": 100,
     "delta": 0.1,
@@ -47,12 +46,8 @@
     "mix_until": 3,
     "mix_alpha": 0.5,
     "mix_gamma": 0,
-    "mix_metric": "kcenter",
     "label_free": true,
     "stratify_pool": true,
-    "label_free_strategy": "predicted",
 
     "results_dir": "Results/Classification/Utils",
-    "save_plots": true,
-    "verbose": true
 }

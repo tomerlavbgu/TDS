@@ -1,0 +1,27 @@
+Name,Description,Values,Default
+task,experiment type, regression classification
+repeats,#experiments with random seeds,Numeric
+datasets,datasets to experiment,List,
+n_estimators,XGBoost model size,List,
+max_depths,XGBoost max_depth param,List,
+n_samples,These parameters define the synthetic dataset: n_features n_informative n_redundant n_classes class_sep noise difficulty_type,See sample config files,See sample config files
+random_state,"For initialization of objects e.g. XGBoost, kDN etc.",Numeric,42
+test_size,Test split size,Numeric,.2
+initial_labeled_size,Pool size in Active Learning,Numeric,.2
+n_iterations,#Iterations in Active Learning,Numeric,.2
+batch_size,#Samples in each iteration in Active Learning,Numeric,.02
+methods,Active Learning methods to experiment,List,See sample config files
+ranking_model_size,TDS Regressor size,Numeric,100
+trim_to,Max trajectory head to examine,Numeric,400
+compress_to,Max trajectory size by compression,Numeric,100
+delta,Min tree value for area calculation,Numeric,.1
+head_size,Size to for trajectory head features,Numeric,.3
+head_size_margin,Head size for the trend features in classification,Numeric,.2
+tail_size,Size to for trajectory tail features,Numeric,.2
+n_clusters,#Clusters for TDS-Segment,Numeric,4
+n_fi,#Features to select for TDS-Segment by features importance,Numeric,5
+mix_until,#Iterationa to mix difficult and random samples,Numeric,3
+mix_alpha,Ratio of random samples,Numeric,.5
+mix_gamma,Adaptive #samples to mix by iteration (0 for non-adaptive),Numeric,0
+label_free,"When false, allow using labels for the trajectories",Boolean,true
+stratify_pool,"For classification Active Learning, stratify sampling from the pool.",Boolean,true

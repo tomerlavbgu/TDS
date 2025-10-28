@@ -1,9 +1,9 @@
 {
     "task": "regression",
-    "repeats": 5,
+    "repeats": 10,
     "datasets": ["bike_sharing_daily", "california_housing", "ct_slice", "diabetes", "protein_tertiary", "russian_housing", "superconductivity", "synthetic", "wine_quality", "year_prediction_msd"],
     "n_estimators": [100, 300, 1000],
-    "max_depths": [6],
+    "max_depths": [6, 8],
     "n_samples": 20000,
     "n_features": 15,
     "n_informative": 12,
@@ -45,11 +45,7 @@
     "n_fi": 5,
     "mix_until": 3,
     "mix_alpha": 0.5,
-    "mix_metric": "kcenter",
     "label_free": true,
-    "label_free_strategy": "predicted",
 
     "results_dir": "Results/Regression/ActiveLearning",
-    "save_plots": true,
-    "verbose": true
 }
